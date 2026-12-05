@@ -1,52 +1,104 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de Privacidade – Mega-Sena: Gerador de Dezenas</title>
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0a1f0e; color: #e8f5e9; line-height: 1.7; }
-    header { background: #081a0b; border-bottom: 1px solid #1b5e20; padding: 48px 24px 40px; text-align: center; }
-    header .badge { display: inline-block; background: #1b5e20; color: #a5d6a7; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; margin-bottom: 16px; }
-    header h1 { font-size: 1.8rem; font-weight: 700; color: #a5d6a7; margin-bottom: 8px; }
-    header p { font-size: .9rem; color: #81c784; }
-    main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
-    .intro { background: #0d2b12; border-left: 4px solid #43a047; border-radius: 0 8px 8px 0; padding: 16px 20px; margin-bottom: 36px; color: #c8e6c9; font-size: .95rem; }
-    .section { margin-bottom: 32px; }
-    .section h2 { font-size: 1rem; font-weight: 700; color: #66bb6a; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
-    .section h2 .num { background: #1b5e20; color: #a5d6a7; font-size: .75rem; font-weight: 700; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-    .section p { font-size: .95rem; color: #c8e6c9; }
-    hr { border: none; border-top: 1px solid #1b3a1f; margin: 32px 0; }
-    footer { text-align: center; padding: 24px; font-size: .8rem; color: #4caf50; border-top: 1px solid #1b3a1f; }
-    footer a { color: #66bb6a; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Mega-Sena: Gerador de Dezenas</title>
+<meta name="description" content="Política de privacidade do app Mega-Sena: Gerador de Dezenas (Android).">
+<style>
+:root { --fundo:#F7F9FC; --texto:#18212E; --suave:#4A5A70; --borda:#D5DCE6; --destaque:#2F5480; --tabela:#EEF2F7; }
+@media (prefers-color-scheme: dark) { :root { --fundo:#0E1A2B; --texto:#E6ECF4; --suave:#9FB0C6; --borda:#2A3B52; --destaque:#F2B632; --tabela:#15253A; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--fundo); color:var(--texto); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+h1 { font-size:1.7rem; line-height:1.25; margin:0 0 12px; }
+h2 { font-size:1.2rem; margin:32px 0 8px; color:var(--destaque); }
+hr { border:0; border-top:1px solid var(--borda); margin:24px 0; }
+a { color:var(--destaque); overflow-wrap:anywhere; }
+code { font-size:.9em; background:var(--tabela); padding:1px 4px; border-radius:4px; overflow-wrap:anywhere; }
+.tabela { overflow-x:auto; margin:12px 0; }
+table { border-collapse:collapse; width:100%; font-size:.95rem; }
+th, td { border:1px solid var(--borda); padding:8px 10px; text-align:left; vertical-align:top; }
+th { background:var(--tabela); }
+em { color:var(--suave); }
+</style>
 </head>
 <body>
-  <header>
-    <div class="badge">Mega-Sena: Gerador de Dezenas</div>
-    <h1>Política de Privacidade</h1>
-    <p>ID: com.lpfr3d.megasenasorteadordenumeros &nbsp;·&nbsp; Última atualização: 20 de agosto de 2026</p>
-  </header>
-  <main>
-    <div class="intro">Este aplicativo foi desenvolvido com respeito à sua privacidade. Leia abaixo como tratamos — ou melhor, como <strong>não</strong> tratamos — seus dados.</div>
-    <div class="section"><h2><span class="num">1</span> Dados coletados</h2><p>O <strong>Mega-Sena: Gerador de Dezenas</strong> <strong>não coleta, transmite nem compartilha nenhuma informação pessoal</strong>. O aplicativo não exige cadastro, login ou qualquer forma de identificação do usuário.</p></div>
-    <hr />
-    <div class="section"><h2><span class="num">2</span> Armazenamento local</h2><p>Todos os dados gerados pelo uso do aplicativo — jogos salvos, configurações de tema e preferências — ficam armazenados <strong>exclusivamente no seu dispositivo</strong>, por meio das tecnologias Android Room (banco de dados local) e DataStore (preferências). Esses dados nunca saem do dispositivo e são apagados quando o aplicativo é desinstalado.</p></div>
-    <hr />
-    <div class="section"><h2><span class="num">3</span> Permissões do Android</h2><p>O aplicativo não solicita permissões sensíveis como câmera, localização, contatos ou microfone. A única comunicação de rede realizada é a consulta pública à API de resultados da Mega-Sena, sem nenhum dado do usuário.</p></div>
-    <hr />
-    <div class="section"><h2><span class="num">4</span> Serviços de terceiros</h2><p>Não integramos redes de anúncios, ferramentas de análise (analytics) nem SDKs de terceiros que coletem dados do usuário. O aplicativo não exibe publicidade.</p></div>
-    <hr />
-    <div class="section"><h2><span class="num">5</span> Conteúdo para maiores de 18 anos</h2><p>Este aplicativo é destinado exclusivamente a pessoas com 18 anos ou mais. Não coletamos intencionalmente informações de menores de idade. Se você acredita que um menor está usando o aplicativo, entre em contato conosco.</p></div>
-    <hr />
-    <div class="section"><h2><span class="num">6</span> Alterações nesta política</h2><p>Esta política poderá ser atualizada ocasionalmente para refletir melhorias no aplicativo. Recomendamos consultá-la periodicamente. Alterações significativas serão comunicadas por meio de novas versões publicadas na Google Play.</p></div>
-    <hr />
-    <div class="section"><h2><span class="num">7</span> Contato</h2><p>Dúvidas ou solicitações relacionadas a esta política podem ser enviadas pelo GitHub: <a href="https://github.com/LPFr3D">github.com/LPFr3D</a></p></div>
-  </main>
-  <footer>
-    <p>© 2026 LPFr3D · Nenhum dado pessoal é coletado ou compartilhado.</p>
-    <p style="margin-top:8px;"><a href="..">← Outras políticas</a></p>
-  </footer>
+<main>
+<h1>Política de Privacidade — Mega-Sena: Gerador de Dezenas</h1>
+<p><strong>Última atualização:</strong> 05 de dezembro de 2026 (versão 2.0 do app)<br><strong>Aplicativo:</strong> <code>com.lpfr3d.megasenasorteadordenumeros</code><br><strong>Desenvolvedor:</strong> LPFr3D</p>
+<hr>
+<h2>1. Quem somos</h2>
+<p>O <strong>Mega-Sena: Gerador de Dezenas</strong> é um aplicativo independente para Android que gera combinações, guarda os jogos do usuário, consulta resultados, confere acertos e organiza bolões entre conhecidos. O app <strong>não</strong> tem vínculo com a Caixa Econômica Federal, <strong>não realiza apostas</strong> e <strong>não movimenta dinheiro</strong>.</p>
+<hr>
+<h2>2. Resumo</h2>
+<ul><li>Não há cadastro, login nem conta. Nós, desenvolvedores, <strong>não recebemos</strong> os seus jogos, bolões ou preferências: eles ficam no seu aparelho.</li><li>O app exibe <strong>anúncios do Google AdMob</strong>. Para isso, o Google pode usar o ID de publicidade e dados técnicos do aparelho, conforme o seu consentimento.</li><li>A compra do <strong>Premium</strong> (que remove os anúncios) é feita pelo <strong>Google Play</strong>; não recebemos dados de pagamento.</li><li>Os resultados da Mega-Sena são consultados em serviços públicos, <strong>sem enviar nenhum dado seu</strong>.</li><li>Não usamos ferramentas de análise (analytics) nem de rastreamento próprias.</li></ul>
+<hr>
+<h2>3. Dados guardados no seu aparelho</h2>
+<p>Estes dados ficam no armazenamento privado do app (banco de dados Room e DataStore). Nós não temos acesso a eles.</p>
+<div class="tabela"><table><thead><tr><th>Dado</th><th>Para quê</th></tr></thead><tbody>
+<tr><td>Jogos salvos (dezenas, nome, favorito, teimosinha, concurso) e o resultado da conferência</td><td>Acompanhar e conferir os seus jogos</td></tr>
+<tr><td>Bolões: nome do bolão, cotas, taxa do organizador, <strong>chave Pix</strong> (opcional)</td><td>Organizar o bolão e montar a imagem de compartilhamento</td></tr>
+<tr><td>Participantes do bolão: <strong>nome</strong>, número de cotas e se já pagou</td><td>Calcular o valor e o rateio de cada um</td></tr>
+<tr><td>Resultados de concursos (histórico embutido e os consultados)</td><td>Mostrar e conferir resultados mesmo sem internet</td></tr>
+<tr><td>Preferências: tema, preço da aposta simples, notificações</td><td>Personalizar o app</td></tr>
+<tr><td>Controles internos: último concurso notificado, contadores de anúncios (sessões, horário e quantidade de anúncios exibidos), situação do Premium em cache, pedido de avaliação</td><td>Evitar avisos repetidos, respeitar os limites de anúncios e lembrar a compra sem internet</td></tr>
+</tbody></table></div>
+<p><strong>Dados de outras pessoas no bolão:</strong> os nomes dos participantes e a chave Pix são digitados por você e ficam só no seu aparelho. Só cadastre quem concordou em participar. Esses dados só saem do aparelho se <strong>você</strong> compartilhar a imagem do bolão (por exemplo, no WhatsApp).</p>
+<p><strong>Backup do Android:</strong> se o backup automático estiver ativado na sua conta Google, o Android pode incluir os dados do app no <strong>seu</strong> backup (armazenado pelo Google na sua conta, criptografado), para restaurá-los num aparelho novo. Nós não temos acesso a esse backup. Você pode desativá-lo nas configurações do Android.</p>
+<p><strong>Como apagar:</strong></p>
+<ul><li>jogos: <strong>Configurações → Limpar jogos salvos</strong>;</li><li>bolões e participantes: excluindo-os na tela do bolão;</li><li>tudo: em <strong>Configurações do Android → Apps → Mega-Sena → Armazenamento → Limpar dados</strong>, ou desinstalando o app.</li></ul>
+<hr>
+<h2>4. Comunicação com serviços externos</h2>
+<div class="tabela"><table><thead><tr><th>Serviço</th><th>O que acontece</th><th>Dados envolvidos</th></tr></thead><tbody>
+<tr><td><strong>Portal de Loterias da Caixa</strong> (<code>servicebus2.caixa.gov.br</code>)</td><td>Consulta pública dos resultados da Mega-Sena</td><td>Nenhum dado seu; só a requisição de rede (que, como toda conexão, expõe o endereço IP ao servidor)</td></tr>
+<tr><td><strong>API comunitária de loterias</strong> (<code>loteriascaixa-api.herokuapp.com</code>)</td><td>Usada como reserva quando a Caixa não responde</td><td>Igual à linha acima</td></tr>
+<tr><td><strong>Google AdMob</strong> e <strong>Google User Messaging Platform</strong></td><td>Exibição de anúncios e pedido de consentimento</td><td>Veja a seção 5</td></tr>
+<tr><td><strong>Google Play Billing</strong></td><td>Compra e restauração do Premium</td><td>Veja a seção 6</td></tr>
+<tr><td><strong>Google Play (avaliação no app)</strong></td><td>Pode exibir o pedido de avaliação da Play Store</td><td>Tratado pelo Google; não recebemos sua avaliação pelo app</td></tr>
+</tbody></table></div>
+<p>As consultas de resultado acontecem quando você abre ou atualiza os resultados e, se as notificações estiverem ativadas, em segundo plano depois do horário do sorteio (para conferir seus jogos e avisar o resultado). Todas usam HTTPS.</p>
+<p><strong>Escanear recibo (beta):</strong> o texto do recibo é lido <strong>no próprio aparelho</strong> pelo ML Kit (modelo embutido no app). A foto é tirada pelo app de câmera do Android (o app não pede permissão de câmera) ou escolhida na galeria; a imagem **não é enviada a nenhum servidor** e a foto temporária é apagada logo após a leitura. Só as dezenas que você confirmar são salvas.</p>
+<p><strong>Widget:</strong> mostra dados que já estão no aparelho; não faz coleta adicional.</p>
+<hr>
+<h2>5. Anúncios (Google AdMob) e consentimento</h2>
+<p>O app exibe anúncios em banner e em tela cheia, fornecidos pelo <strong>Google AdMob</strong>.</p>
+<ul><li>Antes de qualquer anúncio, o <strong>Google User Messaging Platform (UMP)</strong> pede o seu consentimento quando a lei exige. Sem consentimento para personalização, são exibidos apenas anúncios não personalizados.</li><li>Para servir, limitar e medir anúncios e prevenir fraude, o Google pode coletar o <strong>ID de publicidade</strong>, dados técnicos do aparelho (modelo, sistema, idioma, rede), endereço IP, interações com os anúncios e dados de diagnóstico. O SDK também pode usar as APIs de privacidade do Android (Privacy Sandbox: tópicos e atribuição).</li><li>Esses dados são tratados pelo Google conforme a política dele: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li><li>Você pode redefinir ou excluir o ID de publicidade em <strong>Configurações do Android → Privacidade → Anúncios</strong>.</li><li>Não há anúncios nas telas de gerar jogos, de bolão, de detalhe do jogo e de configurações. Quem compra o <strong>Premium</strong> não vê anúncios.</li></ul>
+<hr>
+<h2>6. Premium (Google Play)</h2>
+<p>O Premium é uma compra única processada pelo <strong>Google Play</strong>. O pagamento, o cartão e os dados da sua conta Google ficam com o Google; o app recebe apenas a confirmação de que a compra existe, e guarda essa informação no aparelho para funcionar sem internet. Política do Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<hr>
+<h2>7. Permissões do aplicativo</h2>
+<div class="tabela"><table><thead><tr><th>Permissão</th><th>Motivo</th></tr></thead><tbody>
+<tr><td><code>INTERNET</code> e <code>ACCESS_NETWORK_STATE</code></td><td>Consultar resultados, carregar anúncios e verificar a compra</td></tr>
+<tr><td><code>POST_NOTIFICATIONS</code></td><td>Avisar o resultado dos seus jogos (Android 13+; pedida só quando faz sentido e pode ser desativada)</td></tr>
+<tr><td><code>com.google.android.gms.permission.AD_ID</code></td><td>Uso do ID de publicidade pelos anúncios do AdMob</td></tr>
+<tr><td><code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code></td><td>Incluídas pelo SDK de anúncios do Google para as APIs de privacidade do Android</td></tr>
+<tr><td><code>com.android.vending.BILLING</code></td><td>Comprar o Premium pelo Google Play</td></tr>
+<tr><td><code>WAKE_LOCK</code> e <code>FOREGROUND_SERVICE</code></td><td>Usadas pelo WorkManager para a conferência em segundo plano</td></tr>
+</tbody></table></div>
+<p>O app <strong>não</strong> pede acesso a localização, contatos, câmera, microfone ou arquivos.</p>
+<hr>
+<h2>8. Compartilhamento</h2>
+<p>Não vendemos dados. Nós não recebemos dados pessoais seus. Os únicos terceiros que recebem dados do aparelho são o <strong>Google</strong> (anúncios, consentimento, compra e avaliação) e os servidores de resultados (apenas a requisição de rede), conforme descrito acima. O conteúdo que você compartilha (imagem de bolão ou de resultado, texto de jogos, arquivo CSV) vai para o app que <strong>você</strong> escolher.</p>
+<hr>
+<h2>9. Seus direitos (LGPD)</h2>
+<p>Como os dados ficam no seu aparelho, você mesmo pode consultá-los, corrigi-los e apagá-los a qualquer momento (seção 3). Sobre os dados tratados pelo Google para anúncios e compras, use as ferramentas da sua conta Google (<a href="https://myaccount.google.com">https://myaccount.google.com</a>) ou fale conosco pelo contato abaixo.</p>
+<hr>
+<h2>10. Crianças e adolescentes</h2>
+<p>O app trata de loteria e é destinado <strong>exclusivamente a maiores de 18 anos</strong>. Não coletamos intencionalmente informações de menores de idade. Se você acredita que um menor está usando o app, entre em contato.</p>
+<hr>
+<h2>11. Segurança</h2>
+<p>Os dados locais ficam no armazenamento privado do app, protegido pelo Android (isolamento de apps e criptografia do aparelho). Toda comunicação de rede usa HTTPS.</p>
+<hr>
+<h2>12. Alterações nesta política</h2>
+<p>Quando o app mudar a forma de tratar dados, esta política será atualizada, com nova data no topo, antes da publicação da versão correspondente na Google Play.</p>
+<hr>
+<h2>13. Contato</h2>
+<p>Dúvidas ou solicitações sobre privacidade: <strong><a href="https://github.com/LPFr3D">github.com/LPFr3D</a></strong></p>
+<p>Política publicada em: <strong>https://lpfr3d.github.io/mega-sena</strong></p>
+<hr>
+<p>*Desenvolvido em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD) e com as Políticas do Desenvolvedor da Google Play.*</p>
+</main>
 </body>
 </html>
