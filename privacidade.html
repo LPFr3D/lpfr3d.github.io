@@ -1,235 +1,207 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Política de Privacidade – TábuaMares</title>
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #0d1f2d;
-      color: #eaf4f4;
-      line-height: 1.7;
-    }
-
-    header {
-      background: #0a1f2b;
-      border-bottom: 1px solid #1f4255;
-      padding: 48px 24px 40px;
-      text-align: center;
-    }
-
-    header h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 8px; color: #eaf4f4; }
-    header p  { font-size: 0.95rem; color: #8aa3b0; }
-
-    main {
-      max-width: 760px;
-      margin: 40px auto;
-      padding: 0 20px 60px;
-    }
-
-    section {
-      background: #14303f;
-      border: 1px solid #1f4255;
-      border-radius: 12px;
-      padding: 28px 32px;
-      margin-bottom: 20px;
-    }
-
-    h2 {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: #2fd9c3;
-      margin-bottom: 12px;
-    }
-
-    p   { font-size: 0.95rem; color: #8aa3b0; }
-    p + p { margin-top: 10px; }
-
-    ul  { padding-left: 20px; margin-top: 8px; }
-    li  { font-size: 0.95rem; color: #8aa3b0; margin-bottom: 6px; }
-
-    strong { color: #eaf4f4; }
-    a      { color: #2fd9c3; }
-
-    .chip {
-      display: inline-block;
-      background: #1f4255;
-      color: #8aa3b0;
-      border-radius: 20px;
-      padding: 3px 14px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      margin-bottom: 14px;
-    }
-
-    .warning {
-      border-left: 3px solid #ffc857;
-      padding-left: 14px;
-      margin-top: 16px;
-    }
-    .warning p { color: #8aa3b0; font-size: 0.88rem; }
-
-    footer {
-      text-align: center;
-      font-size: 0.82rem;
-      color: #8aa3b0;
-      padding: 20px;
-      border-top: 1px solid #1f4255;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade / Privacy Policy / Política de Privacidad — TábuaMares</title>
+<!-- Gerado de app/src/main/assets/legal/*.md (pt, en, es) — manter iguais. #en e #es abrem cada idioma; sem âncora, português. -->
+<style>
+:root { --bg:#0A1F2B; --card:#14303F; --line:#1F4255; --aqua:#2FD9C3; --text:#EAF4F4; --muted:#8AA3B0; }
+body { background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; margin:0; }
+main { max-width:720px; margin:0 auto; padding:24px 16px 64px; }
+nav { display:flex; gap:16px; justify-content:center; padding:12px 0; border-bottom:1px solid var(--line); }
+nav a { color:var(--aqua); text-decoration:none; }
+h1 { font-size:1.8rem; margin:24px 0 8px; }
+h2 { font-size:1.25rem; color:var(--aqua); margin:32px 0 8px; border-top:1px solid var(--line); padding-top:24px; }
+h3 { font-size:1.05rem; margin:20px 0 4px; }
+p, li { color:var(--text); }
+strong { color:#fff; }
+hr { border:0; border-top:1px solid var(--line); margin:32px 0; }
+hr ~ p { color:var(--muted); font-size:.9rem; }
+section.lang { display:none; } section.lang:target { display:block; }
+body:not(:has(section.lang:target)) #pt { display:block; }
+</style>
 </head>
 <body>
-
-<header>
-  <h1>Política de Privacidade</h1>
-  <p>TábuaMares — Tábua de Marés Brasil</p>
-</header>
-
+<nav><a href="#pt">Português</a><a href="#en">English</a><a href="#es">Español</a></nav>
 <main>
-
-  <section>
-    <span class="chip">Última atualização: junho de 2026</span>
-    <p>
-      Este documento descreve como o aplicativo <strong>TábuaMares</strong>
-      coleta, usa e protege as informações dos usuários. Ao usar o app, você
-      concorda com os termos aqui descritos.
-    </p>
-  </section>
-
-  <section>
-    <h2>1. Sobre o aplicativo</h2>
-    <p>
-      O <strong>TábuaMares</strong> é um aplicativo de tábua de marés para portos
-      brasileiros que funciona <strong>completamente offline</strong>. Os dados de
-      maré são embarcados no próprio app — nenhuma consulta à internet é feita para
-      obter previsões de maré.
-    </p>
-  </section>
-
-  <section>
-    <h2>2. Dados que coletamos</h2>
-
-    <p><strong>Localização (opcional)</strong></p>
-    <p>
-      Você pode conceder permissão de localização para que o app encontre
-      automaticamente o porto mais próximo de você. A localização é obtida
-      diretamente do sistema operacional (<strong>nunca é enviada a servidores
-      externos</strong>) e é usada exclusivamente para identificar o porto mais
-      próximo via cálculo local (fórmula de Haversine, executada no próprio
-      aparelho).
-    </p>
-    <p>Você pode usar o app normalmente sem conceder essa permissão.</p>
-
-    <p style="margin-top:16px"><strong>Favoritos e preferências</strong></p>
-    <p>
-      Seus locais favoritos e preferências de uso são armazenados
-      <strong>exclusivamente no seu aparelho</strong>, em banco de dados local.
-      Nenhum dado pessoal é transmitido pela internet.
-    </p>
-  </section>
-
-  <section>
-    <h2>3. Publicidade — Google AdMob</h2>
-    <p>
-      O aplicativo exibe anúncios via <strong>Google AdMob</strong>. Para exibir
-      anúncios relevantes, o AdMob pode coletar automaticamente:
-    </p>
-    <ul>
-      <li>Identificador de publicidade do dispositivo (Advertising ID)</li>
-      <li>Informações sobre o dispositivo (modelo, sistema operacional, idioma)</li>
-      <li>Dados de uso e interação com anúncios</li>
-      <li>Endereço IP aproximado (para localização geográfica)</li>
-    </ul>
-    <p style="margin-top:12px">
-      Essas informações são coletadas e processadas pelo Google conforme a
-      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-        Política de Privacidade do Google
-      </a>.
-      Você pode desativar a personalização de anúncios em
-      <em>Configurações → Google → Anúncios</em> no seu aparelho.
-    </p>
-    <p style="margin-top:10px">
-      Em regiões que exigem consentimento explícito (EEA/GDPR), um formulário de
-      consentimento é exibido antes do carregamento dos anúncios. Você pode rever
-      ou alterar sua escolha a qualquer momento em
-      <strong>Configurações → Rever consentimento</strong> no app.
-    </p>
-  </section>
-
-  <section>
-    <h2>4. Seus direitos (LGPD)</h2>
-    <p>
-      A Lei Geral de Proteção de Dados (Lei 13.709/2018) garante a você o direito de:
-    </p>
-    <ul>
-      <li><strong>Acessar</strong> os dados armazenados pelo app no seu dispositivo</li>
-      <li><strong>Corrigir</strong> informações incompletas ou imprecisas</li>
-      <li><strong>Excluir</strong> seus dados pessoais a qualquer momento</li>
-      <li><strong>Revogar</strong> o consentimento dado anteriormente</li>
-    </ul>
-    <p style="margin-top:12px">
-      Para exercer esses direitos, acesse
-      <strong>Configurações → Excluir meus dados</strong> no app. Essa ação
-      remove favoritos, preferências e o consentimento registrado.
-    </p>
-  </section>
-
-  <section>
-    <h2>5. Compartilhamento de dados</h2>
-    <p>
-      Não compartilhamos dados pessoais com terceiros. As únicas informações
-      transmitidas externamente são as coletadas automaticamente pelo Google AdMob,
-      conforme descrito na seção 3.
-    </p>
-  </section>
-
-  <section>
-    <h2>6. Segurança</h2>
-    <p>
-      Os dados armazenados no dispositivo são protegidos pelas medidas de segurança
-      do próprio sistema operacional Android.
-    </p>
-  </section>
-
-  <section>
-    <h2>7. Crianças</h2>
-    <p>
-      O aplicativo não é direcionado a crianças menores de 13 anos e não coleta
-      intencionalmente informações pessoais de crianças.
-    </p>
-  </section>
-
-  <section>
-    <h2>8. Alterações nesta política</h2>
-    <p>
-      Esta política pode ser atualizada periodicamente. Alterações relevantes
-      serão comunicadas por meio de uma atualização no app e nesta página.
-    </p>
-  </section>
-
-  <section>
-    <h2>9. Contato</h2>
-    <p>Dúvidas ou solicitações relacionadas à privacidade:</p>
-    <p style="margin-top:8px">
-      <strong>Desenvolvedor:</strong> Luiz Paulo Frederico<br/>
-      <strong>E-mail:</strong> <a href="mailto:lpfr3d@gmail.com">lpfr3d@gmail.com</a>
-    </p>
-    <div class="warning">
-      <p>
-        Dados de maré: Marinha do Brasil (DHN/CHM). Informações para
-        planejamento — para navegação, consulte sempre as fontes oficiais.
-      </p>
-    </div>
-  </section>
-
+<section class="lang" id="pt" lang="pt-BR">
+<h1>Política de Privacidade</h1>
+<p><strong>Última atualização: dezembro de 2026</strong></p>
+<p>Este documento descreve como o aplicativo <strong>TábuaMares</strong> coleta, usa e protege as informações dos usuários. Ao usar o app, você concorda com os termos aqui descritos.</p>
+<h2>1. Sobre o aplicativo</h2>
+<p>O <strong>TábuaMares</strong> é um aplicativo de tábua de marés para portos brasileiros que funciona <strong>completamente offline</strong>. Os dados de maré são embarcados no próprio app — nenhuma consulta à internet é feita para obter previsões de maré. Curvas, sol, lua, tábua solunar, Radar de Marés, alertas e widgets são calculados no próprio aparelho.</p>
+<p>O app só usa a internet para:</p>
+<ul>
+<li>Exibir anúncios (Google AdMob) — exceto para assinantes Premium</li>
+<li>Comprar e confirmar a assinatura Premium (Google Play)</li>
+<li>Exibir o formulário de consentimento de anúncios, nas regiões que o exigem</li>
+</ul>
+<h2>2. Dados que coletamos</h2>
+<h3>Localização (opcional)</h3>
+<p>Você pode conceder permissão de localização para que o app encontre o porto mais próximo de você ou para buscar portos &quot;perto de mim&quot; no Radar de Marés. A localização é obtida diretamente do sistema operacional, usada apenas no momento da busca e <strong>nunca é enviada a servidores externos</strong> nem guardada pelo app.</p>
+<p>Você pode usar o app normalmente sem conceder essa permissão.</p>
+<h3>Notificações (opcional)</h3>
+<p>Se você criar um alerta de maré, o app pede permissão para enviar notificações. Os alertas são agendados <strong>no próprio aparelho</strong>; nenhum servidor envia essas notificações.</p>
+<h3>Favoritos, preferências, alertas e widgets</h3>
+<p>Seus locais favoritos, preferências, ajustes do Radar de Marés, alertas de maré e a configuração dos widgets são armazenados <strong>exclusivamente no seu aparelho</strong>, em banco de dados local. Nenhum desses dados é transmitido pela internet.</p>
+<h2>3. Assinatura Premium — Google Play</h2>
+<p>A assinatura Premium (mensal, anual ou vitalícia) é vendida e cobrada pelo <strong>Google Play</strong>. O pagamento é processado inteiramente pelo Google: o TábuaMares <strong>não recebe nem armazena</strong> dados de cartão ou de pagamento.</p>
+<p>Para liberar os recursos Premium, o app consulta o Google Play e guarda no aparelho apenas a informação de que há uma assinatura ativa (e de que tipo). Essa consulta é feita quando o app é aberto com internet; sem conexão, vale a última informação guardada.</p>
+<p>Você pode cancelar ou gerenciar a assinatura a qualquer momento no Google Play (<strong>Pagamentos e assinaturas → Assinaturas</strong>) ou pelo app em <strong>Premium → Gerenciar assinatura</strong>. O tratamento desses dados segue a Política de Privacidade do Google.</p>
+<h2>4. Publicidade — Google AdMob</h2>
+<p>Na versão gratuita, o aplicativo exibe anúncios via <strong>Google AdMob</strong>: um banner na tela de marés e, ocasionalmente, um anúncio em tela cheia ao trocar de porto. Os anúncios são sempre <strong>sem som</strong>. Assinantes Premium não veem anúncios.</p>
+<p>Para exibir anúncios, o AdMob pode coletar automaticamente:</p>
+<ul>
+<li>Identificador de publicidade do dispositivo (Advertising ID)</li>
+<li>Informações sobre o dispositivo (modelo, sistema operacional, idioma)</li>
+<li>Dados de uso e interação com anúncios</li>
+<li>Endereço IP aproximado (para localização geográfica)</li>
+</ul>
+<p>Essas informações são coletadas e processadas pelo Google conforme a Política de Privacidade do Google. Você pode desativar a personalização de anúncios em Configurações → Google → Anúncios no seu aparelho.</p>
+<p>Em regiões que exigem consentimento explícito (Espaço Econômico Europeu, Reino Unido e Suíça — GDPR), um formulário de consentimento é exibido antes do carregamento dos anúncios. Nos estados dos EUA com leis de privacidade, você pode recusar a venda ou o compartilhamento dos seus dados para anúncios personalizados. Você pode rever ou alterar sua escolha a qualquer momento em <strong>Configurações → Rever consentimento</strong>.</p>
+<h2>5. Seus direitos</h2>
+<p>Conforme onde você mora — por exemplo, pela Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018), pelo GDPR europeu ou pelas leis de privacidade dos estados dos EUA —, você tem o direito de:</p>
+<ul>
+<li><strong>Acessar</strong> os dados armazenados pelo app no seu dispositivo</li>
+<li><strong>Corrigir</strong> informações incompletas ou imprecisas</li>
+<li><strong>Excluir</strong> seus dados pessoais a qualquer momento</li>
+<li><strong>Revogar</strong> o consentimento dado anteriormente e <strong>se opor</strong> à publicidade personalizada</li>
+</ul>
+<p>Para exercer esses direitos, acesse <strong>Configurações → Excluir meus dados</strong> no app. Essa ação remove favoritos, preferências, ajustes do Radar, alertas de maré (cancelando os avisos agendados) e o consentimento registrado. Para os dados coletados pelo Google para anúncios, use <strong>Configurações → Rever consentimento</strong> e as configurações de anúncios do Google no seu aparelho.</p>
+<p>A assinatura Premium fica vinculada à sua conta Google e <strong>não é cancelada</strong> ao excluir os dados do app; para cancelá-la, use o Google Play.</p>
+<h2>6. Compartilhamento de dados</h2>
+<p>Não compartilhamos dados pessoais com terceiros. As únicas informações transmitidas externamente são as coletadas automaticamente pelo Google AdMob (seção 4) e as necessárias para a compra e a confirmação da assinatura no Google Play (seção 3). Não vendemos dados pessoais.</p>
+<h2>7. Segurança</h2>
+<p>Os dados armazenados no dispositivo são protegidos pelas medidas de segurança do próprio sistema operacional Android.</p>
+<h2>8. Crianças</h2>
+<p>O aplicativo não é direcionado a crianças menores de 13 anos e não coleta intencionalmente informações pessoais de crianças.</p>
+<h2>9. Alterações nesta política</h2>
+<p>Esta política pode ser atualizada periodicamente. Alterações relevantes serão comunicadas por meio de uma atualização no app e nesta página.</p>
+<h2>10. Contato</h2>
+<p>Dúvidas ou solicitações relacionadas à privacidade:</p>
+<p><strong>Desenvolvedor:</strong> Luiz Paulo Frederico<br><strong>E-mail:</strong> Lpfr3d@gmail.com</p>
+<hr>
+<p>Dados de maré: Marinha do Brasil (DHN/CHM). Informações para planejamento — para navegação, consulte sempre as fontes oficiais. A tábua solunar é uma referência popular entre pescadores, não uma previsão científica.</p>
+</section>
+<section class="lang" id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p><strong>Last updated: December 2026</strong></p>
+<p>This document describes how the <strong>Brazil Tide Table</strong> app (TábuaMares) collects, uses and protects user information. By using the app, you agree to the terms described here.</p>
+<h2>1. About the app</h2>
+<p><strong>Brazil Tide Table</strong> is a tide table app for <strong>Brazilian ports only</strong> that works <strong>completely offline</strong>. The tide data is built into the app — no internet request is made to get tide predictions. Curves, sun, moon, solunar table, Tide Radar, alerts and widgets are calculated on the device itself.</p>
+<p>The app only uses the internet to:</p>
+<ul>
+<li>Show ads (Google AdMob) — except for Premium subscribers</li>
+<li>Buy and confirm the Premium subscription (Google Play)</li>
+<li>Show the ad consent form, in the regions that require it</li>
+</ul>
+<h2>2. Data we collect</h2>
+<h3>Location (optional)</h3>
+<p>You can grant location permission so the app finds the port nearest to you, or to search for ports &quot;near me&quot; in the Tide Radar. The location comes directly from the operating system, is used only at the moment of the search and is <strong>never sent to external servers</strong> nor stored by the app.</p>
+<p>You can use the app normally without granting this permission.</p>
+<h3>Notifications (optional)</h3>
+<p>If you create a tide alert, the app asks for permission to send notifications. Alerts are scheduled <strong>on the device itself</strong>; no server sends these notifications.</p>
+<h3>Favorites, preferences, alerts and widgets</h3>
+<p>Your favorite places, preferences, Tide Radar settings, tide alerts and widget configuration are stored <strong>only on your device</strong>, in a local database. None of this data is transmitted over the internet.</p>
+<h2>3. Premium subscription — Google Play</h2>
+<p>The Premium subscription (monthly, yearly or lifetime) is sold and billed by <strong>Google Play</strong>. Payment is processed entirely by Google: the app <strong>does not receive or store</strong> card or payment data.</p>
+<p>To unlock Premium features, the app checks with Google Play and stores on the device only the information that there is an active subscription (and of which type). This check happens when the app is opened with internet; without a connection, the last stored information applies.</p>
+<p>You can cancel or manage the subscription at any time on Google Play (<strong>Payments &amp; subscriptions → Subscriptions</strong>) or in the app under <strong>Premium → Manage subscription</strong>. This data is handled under Google's Privacy Policy.</p>
+<h2>4. Advertising — Google AdMob</h2>
+<p>In the free version, the app shows ads through <strong>Google AdMob</strong>: a banner on the tide screen and, occasionally, a full-screen ad when switching ports. Ads are always <strong>muted</strong>. Premium subscribers see no ads.</p>
+<p>To show ads, AdMob may automatically collect:</p>
+<ul>
+<li>The device advertising identifier (Advertising ID)</li>
+<li>Device information (model, operating system, language)</li>
+<li>Usage data and interaction with ads</li>
+<li>Approximate IP address (for geographic location)</li>
+</ul>
+<p>This information is collected and processed by Google under Google's Privacy Policy. You can turn off ad personalization in Settings → Google → Ads on your device.</p>
+<p>In regions that require explicit consent (European Economic Area, United Kingdom and Switzerland — GDPR), a consent form is shown before ads load. In US states with privacy laws, you can opt out of the sale or sharing of your data for personalized ads. You can review or change your choice at any time in <strong>Settings → Review consent</strong>.</p>
+<h2>5. Your rights</h2>
+<p>Depending on where you live — for example under Brazil's LGPD (Law 13,709/2018), the European GDPR or US state privacy laws — you have the right to:</p>
+<ul>
+<li><strong>Access</strong> the data stored by the app on your device</li>
+<li><strong>Correct</strong> incomplete or inaccurate information</li>
+<li><strong>Delete</strong> your personal data at any time</li>
+<li><strong>Withdraw</strong> consent given before, and <strong>object</strong> to personalized advertising</li>
+</ul>
+<p>To exercise these rights, go to <strong>Settings → Delete my data</strong> in the app. This removes favorites, preferences, Radar settings, tide alerts (cancelling scheduled notices) and the recorded consent. For data collected by Google for ads, use <strong>Settings → Review consent</strong> and your device's Google ad settings.</p>
+<p>The Premium subscription is tied to your Google account and <strong>is not cancelled</strong> when you delete the app data; to cancel it, use Google Play.</p>
+<h2>6. Data sharing</h2>
+<p>We do not share personal data with third parties. The only information transmitted externally is what Google AdMob collects automatically (section 4) and what is needed to buy and confirm the subscription on Google Play (section 3). We do not sell personal data.</p>
+<h2>7. Security</h2>
+<p>Data stored on the device is protected by the Android operating system's own security measures.</p>
+<h2>8. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect personal information from children.</p>
+<h2>9. Changes to this policy</h2>
+<p>This policy may be updated from time to time. Relevant changes will be communicated through an app update and on this page.</p>
+<h2>10. Contact</h2>
+<p>Privacy questions or requests:</p>
+<p><strong>Developer:</strong> Luiz Paulo Frederico<br><strong>Email:</strong> Lpfr3d@gmail.com</p>
+<hr>
+<p>Tide data: Brazilian Navy (DHN/CHM). For planning only — for navigation, always check the official sources. The solunar table is a popular reference among anglers, not a scientific forecast.</p>
+</section>
+<section class="lang" id="es" lang="es">
+<h1>Política de Privacidad</h1>
+<p><strong>Última actualización: diciembre de 2026</strong></p>
+<p>Este documento describe cómo la app <strong>Tabla de Mareas Brasil</strong> (TábuaMares) recopila, usa y protege la información de los usuarios. Al usar la app, aceptas los términos descritos aquí.</p>
+<h2>1. Acerca de la app</h2>
+<p><strong>Tabla de Mareas Brasil</strong> es una app de tabla de mareas <strong>solo para puertos de Brasil</strong> que funciona <strong>completamente sin conexión</strong>. Los datos de marea vienen incluidos en la app: no se hace ninguna consulta a internet para obtener predicciones de marea. Curvas, sol, luna, tabla solunar, Radar de Mareas, alertas y widgets se calculan en el propio dispositivo.</p>
+<p>La app solo usa internet para:</p>
+<ul>
+<li>Mostrar anuncios (Google AdMob), excepto a los suscriptores Premium</li>
+<li>Comprar y confirmar la suscripción Premium (Google Play)</li>
+<li>Mostrar el formulario de consentimiento de anuncios, en las regiones que lo exigen</li>
+</ul>
+<h2>2. Datos que recopilamos</h2>
+<h3>Ubicación (opcional)</h3>
+<p>Puedes dar permiso de ubicación para que la app encuentre el puerto más cercano o para buscar puertos &quot;cerca de mí&quot; en el Radar de Mareas. La ubicación se obtiene directamente del sistema operativo, se usa solo en el momento de la búsqueda y <strong>nunca se envía a servidores externos</strong> ni la guarda la app.</p>
+<p>Puedes usar la app normalmente sin dar este permiso.</p>
+<h3>Notificaciones (opcional)</h3>
+<p>Si creas una alerta de marea, la app pide permiso para enviar notificaciones. Las alertas se programan <strong>en el propio dispositivo</strong>; ningún servidor envía estas notificaciones.</p>
+<h3>Favoritos, preferencias, alertas y widgets</h3>
+<p>Tus lugares favoritos, preferencias, ajustes del Radar de Mareas, alertas de marea y la configuración de los widgets se guardan <strong>solo en tu dispositivo</strong>, en una base de datos local. Ninguno de estos datos se transmite por internet.</p>
+<h2>3. Suscripción Premium — Google Play</h2>
+<p>La suscripción Premium (mensual, anual o vitalicia) la vende y cobra <strong>Google Play</strong>. El pago lo procesa íntegramente Google: la app <strong>no recibe ni guarda</strong> datos de tarjeta ni de pago.</p>
+<p>Para activar las funciones Premium, la app consulta a Google Play y guarda en el dispositivo solo la información de que hay una suscripción activa (y de qué tipo). Esta consulta se hace al abrir la app con internet; sin conexión, vale la última información guardada.</p>
+<p>Puedes cancelar o administrar la suscripción en cualquier momento en Google Play (<strong>Pagos y suscripciones → Suscripciones</strong>) o en la app en <strong>Premium → Administrar suscripción</strong>. Estos datos se tratan según la Política de Privacidad de Google.</p>
+<h2>4. Publicidad — Google AdMob</h2>
+<p>En la versión gratuita, la app muestra anuncios mediante <strong>Google AdMob</strong>: un banner en la pantalla de mareas y, de vez en cuando, un anuncio a pantalla completa al cambiar de puerto. Los anuncios siempre están <strong>silenciados</strong>. Los suscriptores Premium no ven anuncios.</p>
+<p>Para mostrar anuncios, AdMob puede recopilar automáticamente:</p>
+<ul>
+<li>El identificador de publicidad del dispositivo (Advertising ID)</li>
+<li>Información del dispositivo (modelo, sistema operativo, idioma)</li>
+<li>Datos de uso e interacción con los anuncios</li>
+<li>Dirección IP aproximada (para la ubicación geográfica)</li>
+</ul>
+<p>Google recopila y trata esta información según la Política de Privacidad de Google. Puedes desactivar la personalización de anuncios en Ajustes → Google → Anuncios en tu dispositivo.</p>
+<p>En las regiones que exigen consentimiento explícito (Espacio Económico Europeo, Reino Unido y Suiza — RGPD), se muestra un formulario de consentimiento antes de cargar los anuncios. En los estados de EE. UU. con leyes de privacidad, puedes excluirte de la venta o el intercambio de tus datos para anuncios personalizados. Puedes revisar o cambiar tu elección en cualquier momento en <strong>Ajustes → Revisar consentimiento</strong>.</p>
+<h2>5. Tus derechos</h2>
+<p>Según dónde vivas — por ejemplo, la LGPD de Brasil (Ley 13.709/2018), el RGPD europeo o las leyes de privacidad de los estados de EE. UU. —, tienes derecho a:</p>
+<ul>
+<li><strong>Acceder</strong> a los datos que la app guarda en tu dispositivo</li>
+<li><strong>Corregir</strong> información incompleta o inexacta</li>
+<li><strong>Eliminar</strong> tus datos personales en cualquier momento</li>
+<li><strong>Retirar</strong> el consentimiento dado y <strong>oponerte</strong> a la publicidad personalizada</li>
+</ul>
+<p>Para ejercer estos derechos, ve a <strong>Ajustes → Eliminar mis datos</strong> en la app. Esto borra favoritos, preferencias, ajustes del Radar, alertas de marea (cancelando los avisos programados) y el consentimiento registrado. Para los datos que Google recopila para anuncios, usa <strong>Ajustes → Revisar consentimiento</strong> y los ajustes de anuncios de Google de tu dispositivo.</p>
+<p>La suscripción Premium está vinculada a tu cuenta de Google y <strong>no se cancela</strong> al eliminar los datos de la app; para cancelarla, usa Google Play.</p>
+<h2>6. Intercambio de datos</h2>
+<p>No compartimos datos personales con terceros. La única información que se transmite fuera del dispositivo es la que Google AdMob recopila automáticamente (sección 4) y la necesaria para comprar y confirmar la suscripción en Google Play (sección 3). No vendemos datos personales.</p>
+<h2>7. Seguridad</h2>
+<p>Los datos guardados en el dispositivo están protegidos por las medidas de seguridad del propio sistema operativo Android.</p>
+<h2>8. Niños</h2>
+<p>La app no está dirigida a menores de 13 años y no recopila intencionalmente información personal de niños.</p>
+<h2>9. Cambios en esta política</h2>
+<p>Esta política puede actualizarse de vez en cuando. Los cambios relevantes se comunicarán mediante una actualización de la app y en esta página.</p>
+<h2>10. Contacto</h2>
+<p>Dudas o solicitudes sobre privacidad:</p>
+<p><strong>Desarrollador:</strong> Luiz Paulo Frederico<br><strong>Correo:</strong> Lpfr3d@gmail.com</p>
+<hr>
+<p>Datos de marea: Marina de Brasil (DHN/CHM). Información para planificación: para navegar, consulta siempre las fuentes oficiales. La tabla solunar es una referencia popular entre pescadores, no un pronóstico científico.</p>
+</section>
 </main>
-
-<footer>
-  &copy; 2026 Luiz Paulo Frederico &middot; TábuaMares
-</footer>
-
 </body>
 </html>
