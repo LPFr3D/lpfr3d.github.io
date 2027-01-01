@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de privacidade do Farol</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<h1>Política de privacidade do Farol</h1>
+<p class="apoio">Farol: Controle de Gastos, app Android (com.lpfr3d.farolinvestidor). Desenvolvedor: LPFr3D.<br>
+Última atualização: 31 de dezembro de 2026, versão 1.0.0 do app.</p>
+
+<div class="resumo">
+<h2>Em poucas palavras</h2>
+<ul>
+<li>O Farol só lê notificações se você ligar isso, e só as dos bancos que você escolher.</li>
+<li>O texto das notificações não é enviado para a internet. O que vai é o lançamento: valor, data, categoria e descrição, que pode ser o nome da loja ou da pessoa.</li>
+<li>Seus lançamentos ficam guardados no Firebase, um serviço do Google, mesmo que você não crie uma conta.</li>
+<li>A versão grátis mostra anúncios do Google. Nenhum lançamento, valor, loja ou banco é passado a eles.</li>
+<li>Não vendemos seus dados.</li>
+<li>Você apaga tudo em Ajustes, Apagar tudo.</li>
+</ul>
+</div>
+
+<h2 id="notificacoes">1. Leitura das notificações do banco</h2>
+<p>É opcional. Para ligar, você escolhe o banco, lê a explicação, toca em “Concordo e continuar” e dá a permissão na tela do Android. Sem isso, o resto do app funciona do mesmo jeito.</p>
+<ul>
+<li><strong>O que é lido:</strong> o título e o texto das notificações dos apps de banco ou carteira que você escolheu. A permissão do Android vale para todas as notificações, mas o Farol descarta as dos outros apps sem abrir o conteúdo nem guardar nada.</li>
+<li><strong>Para quê:</strong> achar o valor, a loja ou pessoa, o dia, a hora e o tipo (compra, Pix ou estorno) e montar o lançamento.</li>
+<li><strong>O que fica só no celular:</strong> as compras que esperam a sua confirmação, por até 60 dias; os avisos com “R$” que o Farol não entendeu, por até 7 dias; e, por até 60 dias, uma marca de cada aviso já lido (um código que não permite refazer o texto, o banco, o valor e a hora), para não contar a mesma compra duas vezes. O final do cartão e o CPF são retirados antes de guardar. Avisos reconhecidos como código de verificação, compra recusada, fatura ou oferta são ignorados. Nada disso entra no backup do Android.</li>
+<li><strong>O que vai para a internet:</strong> a compra que você confirma, como lançamento. No Premium, também a que entra sozinha, nas lojas em que você ligou “Lançar sempre sozinho”. E, para a próxima compra, o nome da loja ou pessoa com a categoria que você escolheu.</li>
+<li><strong>Como desligar:</strong> em Ajustes, Ler minhas compras, toque em “Parar de ler”; ou tire a permissão nas configurações do Android.</li>
+</ul>
+<p>O Farol não tem ligação com os bancos, não entra na sua conta e nunca pede senha, agência ou número de cartão. Ele não lê SMS.</p>
+
+<h2>2. O que fica guardado na internet</h2>
+<p>O Farol usa o Firebase Authentication e o Cloud Firestore, do Google. Os dados viajam com criptografia, ficam criptografados nos servidores, e as regras de acesso só deixam cada conta ler e mudar os próprios dados.</p>
+<div class="tabela"><table>
+<tr><th>Dado</th><th>Para quê</th></tr>
+<tr><td>Identificador da conta. O app cria uma conta sem nome e sem e-mail na primeira abertura</td><td>Separar os seus dados dos de outras pessoas</td></tr>
+<tr><td>E-mail, só se você criar uma conta ou entrar com o Google. Com o Google, o Firebase também recebe o nome e a foto do seu perfil, que o Farol não usa nem mostra</td><td>Entrar em outro celular e recuperar a senha. A senha é cuidada pelo Firebase, e nós não a vemos</td></tr>
+<tr><td>Lançamentos, contas fixas, limites, categorias e lojas aprendidas</td><td>Mostrar o seu mês e guardar os dados se você trocar de celular</td></tr>
+<tr><td>Dados técnicos, como endereço IP, modelo do celular e versão do app</td><td>Segurança e funcionamento dos serviços do Google</td></tr>
+</table></div>
+<p>A descrição de um lançamento pode ter o nome de outra pessoa, como no Pix. Você pode mudar o texto antes de confirmar.</p>
+
+<h2>3. O que fica no celular</h2>
+<ul>
+<li>Uma cópia dos lançamentos, para o app funcionar sem internet.</li>
+<li>Preferências, como o tema, e contadores usados para não repetir convites. Se o backup do Android estiver ligado, elas vão para o backup da sua conta Google. Os lançamentos e as notificações lidas não vão.</li>
+<li>Se a assinatura do Premium está ativa.</li>
+<li>A planilha que você exportar, na pasta que você escolher.</li>
+</ul>
+
+<h2>4. Anúncios</h2>
+<p>Na versão grátis, algumas telas mostram um anúncio pequeno no rodapé, do Google AdMob. Para mostrar, limitar e medir anúncios e evitar fraude, o Google pode coletar o identificador de publicidade, o endereço IP (que indica a região aproximada), interações com os anúncios, dados do aparelho e de diagnóstico. Onde a lei exige, o app pede a sua escolha antes, e ela pode ser mudada em Ajustes, Privacidade dos anúncios.</p>
+<p>Não passamos ao AdMob nenhum lançamento, valor, loja ou banco. Você pode apagar o identificador de publicidade nas configurações de privacidade do Android. Quem assina o Premium não vê anúncios. Veja <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR">como o Google usa esses dados</a>.</p>
+
+<h2>5. Assinatura do Premium</h2>
+<p>A compra é feita na Google Play. O Farol recebe da Play se a assinatura existe e está paga. Não recebemos o número do cartão nem outros dados do pagamento.</p>
+
+<h2>6. Mensagens e avaliação</h2>
+<p>“Contar um problema”, “Dar uma ideia ou opinião” e “Enviar exemplo” abrem o seu app de e-mail com a mensagem à vista. Nada é enviado até você tocar em enviar. As duas primeiras levam a versão do app, a do Android e o modelo do celular. O exemplo leva o aviso do banco com os números trocados por 0: confira e apague nomes antes de enviar. Usamos o seu e-mail só para responder e melhorar o app.</p>
+<p>O pedido de avaliação é uma janela da própria Google Play.</p>
+
+<h2>7. Com quem os dados são compartilhados</h2>
+<p>Com o Google, que presta os serviços citados acima: Firebase, AdMob e Google Play. Os servidores podem ficar fora do Brasil. Também podemos entregar dados se a lei ou a Justiça obrigar. Não vendemos dados. Veja a <a href="https://policies.google.com/privacy?hl=pt-BR">política de privacidade do Google</a>.</p>
+
+<h2 id="apagar">8. Por quanto tempo, e como apagar</h2>
+<ul>
+<li>Os dados da conta ficam guardados até você apagar.</li>
+<li><strong>Apagar tudo:</strong> em Ajustes, Apagar tudo. Isso apaga do servidor os lançamentos, contas fixas, limites, categorias e lojas, apaga a conta e apaga do celular as notificações lidas. Não dá para desfazer. A cópia interna usada sem internet pode ocupar espaço até você desinstalar o app ou limpar os dados dele no Android, mas deixa de aparecer.</li>
+<li><strong>Se você nunca criou uma conta:</strong> desinstalar o app não apaga o que está no servidor, e depois não há como saber quais dados eram seus. Use Apagar tudo <strong>antes</strong> de desinstalar. O mesmo vale se você entrar em uma conta que já existia e escolher não levar os lançamentos do celular: eles ficam no servidor, sem nome nem e-mail.</li>
+<li>Registros técnicos do servidor podem guardar o identificador da conta por cerca de 30 dias, sem os lançamentos.</li>
+<li>Apagar os dados não cancela a assinatura: cancele na Google Play.</li>
+</ul>
+<p>Não tem mais o app? Veja <a href="../delete/">como pedir para apagar</a>.</p>
+
+<h2>9. Seus direitos</h2>
+<p>A Lei Geral de Proteção de Dados (LGPD) garante a você consultar, corrigir, levar e apagar seus dados, saber com quem foram compartilhados e retirar o seu consentimento. Quase tudo se faz no próprio app. Para o resto, escreva para o endereço abaixo. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+<p>Tratamos os lançamentos e a conta para prestar o serviço que você pediu; as notificações, com o seu consentimento; e os registros técnicos, por segurança.</p>
+
+<h2>10. Menores de idade</h2>
+<p>O Farol é para maiores de 18 anos. Não coletamos de propósito dados de menores. Se souber de algum caso, escreva para nós, e apagaremos.</p>
+
+<h2>11. Mudanças nesta política</h2>
+<p>Se ela mudar, a nova versão aparece nesta página, com outra data. Mudança importante no uso dos dados será avisada no app.</p>
+
+<h2>12. Contato</h2>
+<p><a href="mailto:farolinvestidor@gmail.com">farolinvestidor@gmail.com</a></p>
+
+<footer><a href="../terms/">Termos de uso</a> · <a href="../delete/">Apagar conta e dados</a></footer>
+</main>
+</body>
+</html>
